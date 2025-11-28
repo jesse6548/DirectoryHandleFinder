@@ -1,0 +1,115 @@
+# C++ Build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.exp
+*.ilk
+*.map
+*.pdb
+*.obj
+*.o
+*.lo
+*.la
+*.al
+
+# Build directories
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+Win32/
+.vs/
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.aps
+*.pch
+*.vspscc
+*_i.c
+*_p.c
+*.ncb
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.sbr
+*.scc
+[Bb]in
+[Dd]ebug*/
+[Rr]elease*/
+Ankh.NoLoad
+
+# Visual Studio files
+*.vcxproj.filters
+*.vcxproj.user
+*.vcproj.*.user
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+.#*
+
+# Log files
+*.log
+*.txt
+scan.log
+test_scan.log
+results.txt
+test_results.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Package files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Deployment directory (keep structure but ignore contents)
+DirectoryHandleFinder_Release/
+
+# Test output files
+test_*.log
+test_*.txt
+
+# Local configuration files
+config.local
+*.local
